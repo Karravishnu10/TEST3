@@ -1,64 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Online Shopping Portal</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>Online Shopping Portal</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Online Shopping Portal</h1>
-    </header>
+  <header>
+    <h1>Online Shopping Portal</h1>
+  </header>
 
-    <!-- Add New Product -->
-    <section id="new-product">
-        <h2>Add New Product</h2>
-        <form id="product-form">
-            <label>Name: <input type="text" name="name" required></label><br>
-            <label>Description: <input type="text" name="description" required></label><br>
-            <label>Price: <input type="number" name="price" step="0.01" required></label><br>
-            <label>Stock: <input type="number" name="stock" required></label><br>
-            <label>Category: <input type="text" name="category"></label><br>
-            <label>Image URL: <input type="text" name="imageURL"></label><br>
-            <button type="submit">Add Product</button>
-        </form>
-    </section>
+  <!-- Add New Product -->
+  <section id="new-product">
+    <h2>Add New Product</h2>
+    <form id="product-form">
+      <label>Name: <input type="text" name="name" required></label><br>
+      <label>Description: <input type="text" name="description" required></label><br>
+      <label>Price: <input type="number" name="price" step="0.01" required></label><br>
+      <label>Stock: <input type="number" name="stock" required></label><br>
+      <label>Category: <input type="text" name="category"></label><br>
+      <label>Image URL: <input type="text" name="imageURL"></label><br>
+      <button type="submit">Add Product</button>
+    </form>
+  </section>
 
-    <!-- Product Filters & Sorting -->
-    <section id="product-filters">
-        <h2>Filter & Sort Products</h2>
-        <label>Price Min: <input type="number" id="price-min" step="0.01"></label>
-        <label>Price Max: <input type="number" id="price-max" step="0.01"></label>
-        <label>Stock Min: <input type="number" id="stock-min"></label>
-        <label>Stock Max: <input type="number" id="stock-max"></label>
-        <label>Sort By: 
-            <select id="sort-by">
-                <option value="">--Select--</option>
-                <option value="price">Price</option>
-                <option value="stock">Stock</option>
-            </select>
-        </label>
-        <label>Order: 
-            <select id="sort-order">
-                <option value="asc">Ascending</option>
-                <option value="desc">Descending</option>
-            </select>
-        </label>
-        <button id="apply-filters">Apply</button>
-    </section>
+  <!-- Product Filters & Sorting -->
+  <section id="product-filters">
+    <h2>Filter & Sort Products</h2>
+    <label>Price Min: <input type="number" id="price-min" step="0.01"></label>
+    <label>Price Max: <input type="number" id="price-max" step="0.01"></label>
+    <label>Stock Min: <input type="number" id="stock-min"></label>
+    <label>Stock Max: <input type="number" id="stock-max"></label>
+    <label>Sort By:
+      <select id="sort-by">
+        <option value="">--Select--</option>
+        <option value="price">Price</option>
+        <option value="stock">Stock</option>
+      </select>
+    </label>
+    <label>Order:
+      <select id="sort-order">
+        <option value="asc">Ascending</option>
+        <option value="desc">Descending</option>
+      </select>
+    </label>
+    <button id="apply-filters">Apply</button>
+  </section>
 
-    <!-- Products List -->
-    <section id="products-section">
-        <h2>Products</h2>
-        <div id="products-container"></div>
-    </section>
+  <!-- Products List -->
+  <section id="products-section">
+    <h2>Products</h2>
+    <div id="products-container"></div>
+  </section>
 
-    <!-- Orders List -->
-    <section id="orders-section">
-        <h2>Orders</h2>
-        <div id="orders-container"></div>
-    </section>
+  <!-- Orders List -->
+  <section id="orders-section">
+    <h2>Orders</h2>
+    <div id="orders-container"></div>
+  </section>
 
-    <script src="main.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>

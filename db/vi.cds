@@ -5,7 +5,8 @@ using { cuid, managed } from '@sap/cds/common';
 // --------------------
 // Products
 // --------------------
-entity Products : cuid, managed {
+entity Products :  managed {
+    key ID : Integer;
     name        : String(100);
     description : String(255);
     price       : Decimal(10,2);
